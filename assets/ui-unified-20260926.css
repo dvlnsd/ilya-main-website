@@ -349,3 +349,18 @@ main p,main a,main span,main strong,main em,main button{font-weight:300!importan
  .sumba-final-prices p{font-size:12px}
  .sumba-final-booking-copy>a{width:100%;min-width:0}
 }
+
+/* Ocean Editorial: journal articles, including new posts using the shared stylesheet. */
+body:has(.article-body){background:#091723!important;color:#f2f0ea!important}
+body:has(.article-body) main{background:#091723!important;color:#f2f0ea!important;padding-bottom:72px}
+body:has(.article-body) .article-heading{max-width:1080px;margin:0 auto;padding:clamp(105px,12vw,175px) clamp(22px,6vw,80px) 45px;text-align:left;background:transparent!important}
+body:has(.article-body) .article-heading h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif!important;font-size:clamp(32px,5vw,68px)!important;font-weight:400!important;line-height:1.1!important;letter-spacing:-.035em;margin:0 0 26px;color:#f2f0ea!important}
+body:has(.article-body) .article-heading p{color:#c5d0d5!important;line-height:1.6;max-width:780px}
+body:has(.article-body) .article-body{max-width:1080px;margin:0 auto;padding:0 clamp(22px,6vw,80px);background:transparent!important;color:#f2f0ea!important}
+body:has(.article-body) .article-body p{font-size:clamp(17px,1.5vw,21px)!important;line-height:1.7!important;color:#d3dbde!important}
+body:has(.article-body) .article-body h2,body:has(.article-body) .article-body h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif!important;font-weight:400!important;color:#f2f0ea!important;text-align:left!important}
+body:has(.article-body) .article-body a{color:#79b5bf!important;text-decoration:underline;text-underline-offset:4px}
+body:has(.article-body) .article-figure{margin:36px 0}
+body:has(.article-body) .article-figure img{max-width:100%;height:auto;filter:none!important;border-radius:0!important}
+body:has(.article-body) .article-figure figcaption{color:#c5d0d5!important;text-align:left;font-size:13px;line-height:1.5;margin-top:12px}
+body:has(.article-body) .footer{background:#091723!important;border-top:1px solid rgba(174,202,211,.23);color:#f2f0ea!important}
