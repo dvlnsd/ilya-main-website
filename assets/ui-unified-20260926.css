@@ -364,3 +364,14 @@ body:has(.article-body) .article-figure{margin:36px 0}
 body:has(.article-body) .article-figure img{max-width:100%;height:auto;filter:none!important;border-radius:0!important}
 body:has(.article-body) .article-figure figcaption{color:#c5d0d5!important;text-align:left;font-size:13px;line-height:1.5;margin-top:12px}
 body:has(.article-body) .footer{background:#091723!important;border-top:1px solid rgba(174,202,211,.23);color:#f2f0ea!important}
+
+/* Unified brand mark and clean section boundaries, 2026-12-28. */
+body:not(.ocean-editorial) .site-header .header-mark{position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;display:grid!important;place-items:center!important;width:80px!important;height:44px!important;max-width:none!important;color:#5d9faa!important;pointer-events:auto!important;z-index:5!important;border:0!important;box-shadow:none!important;text-decoration:none!important}
+.site-header .header-mark svg{display:block!important;width:100%!important;height:auto!important;max-width:100%!important}
+.site-header a.header-mark:not(:has(svg)){font-size:0!important;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 76'%3E%3Cpath fill='%235d9faa' d='M8 33c31-17 61-17 92 3 31-20 61-20 92-3-35-7-64 4-92 30C72 37 43 26 8 33Z'/%3E%3C/svg%3E") center/100% auto no-repeat!important}
+.site-header{border-bottom:0!important;box-shadow:none!important}
+.site-header a.header-mark{pointer-events:auto!important}
+.footer,.unified-menu-nav a,.unified-menu-panel,.journal-card-hero,body:has(.article-body) .footer{border:0!important}
+.journal-grid .journal-card:after{content:none!important}
+.journal-heading,.journal-tools,.journal-feed,.article-heading,.article-body{border-top:0!important;border-bottom:0!important}
+@media(max-width:640px){body:not(.ocean-editorial) .site-header .header-mark{width:62px!important;height:42px!important}}
