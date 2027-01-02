@@ -217,3 +217,14 @@ body.ocean-editorial{margin:0!important;background:var(--oe-bg)!important;color:
 .ocean-training .oe-training-trip p{max-width:720px}
 @media(max-width:900px){.ocean-home .oe-press,.ocean-training .oe-press{grid-template-columns:repeat(4,max-content);gap:clamp(18px,5.6vw,42px);padding:19px 16px 24px}.ocean-home .oe-press>span,.ocean-training .oe-press>span{grid-column:1/-1;justify-self:center;font-size:10px!important;margin-bottom:-10px}.ocean-home .oe-service-feature{min-height:390px}}
 @media(max-width:640px){.ocean-home .oe-about figure img{height:auto;aspect-ratio:5/4}.ocean-home .oe-about{gap:24px;padding-block:38px 48px}.ocean-home .oe-about-facts{margin-top:20px}.ocean-home .oe-service-row{gap:12px}.ocean-home .oe-service-feature{min-height:310px}.ocean-home .oe-contact-choices{display:grid;width:100%;justify-items:center}.ocean-home .oe-contact-choices a{max-width:100%;white-space:normal;text-align:center}.ocean-home .oe-journal-grid{grid-template-columns:1fr}}
+
+/* Homepage: two editorial contact choices. */
+.ocean-home .oe-home-contact{display:block;text-align:left;padding-block:clamp(56px,7vw,104px)}
+.ocean-home .oe-home-contact h2{max-width:960px;font-size:clamp(32px,4.1vw,58px);line-height:1.16;margin:0 0 clamp(36px,5vw,65px)}
+.ocean-home .oe-contact-rows{width:100%;max-width:1180px;border-top:1px solid var(--oe-line)}
+.ocean-home .oe-contact-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(14px,3vw,45px);padding:clamp(24px,3vw,42px) 0;border-bottom:1px solid var(--oe-line);text-decoration:none}
+.ocean-home .oe-contact-row h3{font-size:clamp(26px,3vw,43px);line-height:1.12;margin:0 0 9px;overflow-wrap:break-word}
+.ocean-home .oe-contact-row p{font-size:clamp(14px,1.35vw,19px);line-height:1.4}
+.ocean-home .oe-contact-arrow{width:clamp(48px,6vw,75px);aspect-ratio:1;border:1px solid var(--oe-accent);color:var(--oe-accent);border-radius:50%;display:grid;place-items:center;font-size:clamp(23px,3vw,34px);transition:background .2s,color .2s}
+.ocean-home .oe-contact-row-primary .oe-contact-arrow,.ocean-home .oe-contact-row:hover .oe-contact-arrow{background:var(--oe-accent);color:var(--oe-bg)}
+@media(max-width:430px){.ocean-home .oe-contact-row{gap:12px;padding:22px 0}.ocean-home .oe-contact-row h3{font-size:25px}.ocean-home .oe-contact-row p{font-size:14px}.ocean-home .oe-home-contact h2{font-size:31px;margin-bottom:30px}}
