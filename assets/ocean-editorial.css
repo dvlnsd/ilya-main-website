@@ -212,7 +212,7 @@ body.ocean-editorial{margin:0!important;background:var(--oe-bg)!important;color:
 .ocean-home .oe-reviews{padding-block:clamp(50px,6vw,100px)}
 .ocean-home .oe-contact-choices{display:flex;flex-wrap:wrap;gap:12px 18px;justify-content:center}
 .ocean-home .oe-home-contact h2{max-width:900px;font-size:clamp(34px,4.4vw,65px)}
-.ocean-home .oe-journal-grid>a:nth-child(-n+2) img{object-fit:contain;background:#121e28}
+.ocean-home .oe-journal-grid>a[href='/spicy-knives-kepa-acero-dane-gudauskas-indonesia.html'] img{object-fit:contain;background:#121e28}
 .ocean-training .oe-training-trip{padding-block:clamp(44px,6vw,80px)}
 .ocean-training .oe-training-trip p{max-width:720px}
 @media(max-width:900px){.ocean-home .oe-press,.ocean-training .oe-press{grid-template-columns:repeat(4,max-content);gap:clamp(18px,5.6vw,42px);padding:19px 16px 24px}.ocean-home .oe-press>span,.ocean-training .oe-press>span{grid-column:1/-1;justify-self:center;font-size:10px!important;margin-bottom:-10px}.ocean-home .oe-service-feature{min-height:390px}}
